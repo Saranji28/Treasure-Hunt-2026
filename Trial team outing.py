@@ -3,11 +3,13 @@ import streamlit as st
 Team_Name = "Bahubali"
 Answer1 = "Pipeline"
 
+st.title("Treasure Hunt")
 while True:
-    Team_Name = input("Team Name:")
-    Answer1 = input("Special word:")
-    if Team_Name == "Bahubali" and Answer1 == "Pipeline":
-        st.print("Riddle #2")
+    Team_Name = st.text_input("Team Name:")
+    Answer1 = st.text_input("Special word:")
+    if st.button("submit")   
+        if Team_Name == "Bahubali" and Answer1 == "Pipeline":
+        st.success("Riddle #2")
         break
     else:
-        st.print("Wrong Answer")
+        st.error("Wrong Answer")
