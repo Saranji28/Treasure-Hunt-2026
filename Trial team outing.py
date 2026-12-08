@@ -11,5 +11,5 @@ while True:
         if Team_Name1 == "Bahubali" and Answer11 == "Pipeline":
             st.success("Riddle #2")
 break
-        else:
-            st.error("Wrong Answer")
+else:
+    st.error("Wrong Answer")
