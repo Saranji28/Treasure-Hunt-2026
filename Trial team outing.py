@@ -10,6 +10,6 @@ while True:
     if st.button("submit"):
         if Team_Name1 == "Bahubali" and Answer11 == "Pipeline":
             st.success("Riddle #2")
-            break
+break
         else:
             st.error("Wrong Answer")
